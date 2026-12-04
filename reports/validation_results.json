@@ -1,0 +1,12 @@
+{
+  "rows": 1696,
+  "columns": 30,
+  "missing_cells": 0,
+  "duplicate_restaurant_ids": 0,
+  "order_reconciliation_failures": 0,
+  "delivery_share_sum_failures": 0,
+  "all_channel_share_fields_sum_to_100pct": false,
+  "total_orders": 2019134,
+  "aggregator_share_all_orders_pct": 61.24,
+  "single_aggregator_delivery_share_70pct_count": 0
+}
